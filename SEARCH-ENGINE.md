@@ -19,7 +19,7 @@ Developed a non case sensitive search enigine which helps me find appropriate fi
 
 ***
 
-# 3. SEARCH: FOND MEDIA FILES
+# 3. SEARCH: FOUND MEDIA FILES
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_searchearchfound.PNG)
 
 ***
