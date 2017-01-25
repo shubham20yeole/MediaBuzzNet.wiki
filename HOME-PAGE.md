@@ -1,5 +1,4 @@
-Welcome to the MediaBuzzNet wiki!
-
+# Welcome to the MediaBuzzNet wiki!
 
 Project is available at: http://mediabuzznet.herokuapp.com 
 
