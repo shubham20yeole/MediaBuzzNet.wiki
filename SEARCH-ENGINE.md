@@ -9,11 +9,13 @@ Developed a non case sensitive search enigine which helps me find appropriate fi
 
 ***
 
-* # BEFORE SEARCH
+* BEFORE SEARCH
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_search1.PNG)
-***
-* # SEARCH: FOUND NOTHING
+
+
+* SEARCH: FOUND NOTHING
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_searchfoundnothing.PNG)
-***
-* # SEARCH: FOND MEDIA FILES
+
+
+* SEARCH: FOND MEDIA FILES
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_searchearchfound.PNG)
