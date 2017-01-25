@@ -1,6 +1,6 @@
-Welcome to the MediaBuzzNet wiki!
+# Welcome to the MediaBuzzNet Search Engine Page!
 
-Project is available at: http://mediabuzznet.herokuapp.com 
+### Project is available at: http://mediabuzznet.herokuapp.com 
 
 ***
 
