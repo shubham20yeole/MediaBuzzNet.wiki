@@ -5,7 +5,7 @@
 ***
 
 ### My Other Projects: VIEW 1
-![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_myprojects.PNG)
+![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_myproject.PNG)
 
 ***
 
