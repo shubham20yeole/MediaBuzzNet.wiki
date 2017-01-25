@@ -1,6 +1,6 @@
-Welcome to the MediaBuzzNet wiki!
+# Welcome to the MediaBuzzNet Upload Media Page!
 
-Project is available at: http://mediabuzznet.herokuapp.com 
+### Project is available at: http://mediabuzznet.herokuapp.com 
 
 ***
 
