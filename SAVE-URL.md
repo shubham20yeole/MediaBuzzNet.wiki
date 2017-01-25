@@ -1,4 +1,4 @@
-# Welcome to the MediaBuzzNet Upload Media Page!
+# Welcome to the MediaBuzzNet Save Media URL Page!
 
 ### Project is available at: http://mediabuzznet.herokuapp.com 
 
