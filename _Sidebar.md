@@ -17,7 +17,7 @@
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_searchearchfound.PNG)
 ***
 ### My other projects view 1
-![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_myprojects.PNG)
+![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_myproject.PNG)
 ***
 ### My other projects view 1
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_myprojects2.PNG)
