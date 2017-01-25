@@ -9,7 +9,7 @@ Developed a non case sensitive search enigine which helps me find appropriate fi
 
 ***
 
-* BEFORE SEARCH
+# * BEFORE SEARCH
 ![](https://github.com/shubham20yeole/image/blob/master/mediabuzznet_search1.PNG)
 
 
